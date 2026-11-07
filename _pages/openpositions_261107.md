@@ -17,7 +17,7 @@ Applications for postdoctoral positions are accepted on a rolling basis. We are 
 
 We are seeking (up to) two PhD students to join our group in Fall 2027, either in Statistics or Psychology. Interested applicants should apply directly to the University of Toronto [School of Graduate Studies Online Application Portal](https://admissions.sgs.utoronto.ca/apply/) to be formally considered and indicate me (Jun Young Park) as a potential supervisor. please note that applications for PhD programs at the University of Toronto are typically due in late November.
 
-We are seeking applicants with strong quantitative backgrounds, especially in mathematics and statistics, and expertise in computer science is also a plus. Prior knowledge of domain-specific subjects (e.g., brain imaging or genetics) is not required for admission.
+We are seeking applicants with strong quantitative backgrounds, especially in mathematics and statistics, and expertise in computer science is also a plus. Prior knowledge of domain-specific subjects (e.g., brain imaging or genetics) is not required for admission. 
 
 Our group has been developing novel statistical methods for enhancing scientific discoveries. Please visit [our research page](https://junjypark.github.io/research/) to see if our group aligns well with your research interests. Of course, proposing new research directions would be highly valued and welcome. 
 
