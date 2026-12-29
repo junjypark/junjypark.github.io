@@ -217,7 +217,7 @@ scholar:
   style: apa
   locale: en
 
-  version: "202611281"
+  version: "202612301"
 
   source: /_bibliography/
   bibliography: papers.bib
